@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="ペットの写真から、うちの子だけの動くLINEスタンプを制作。トイプードルの2D・3D見本と16個セットの料金をご覧ください。">
+  <meta name="theme-color" content="#f1f8ff">
+  <title>うちの子の動くLINEスタンプ制作 | Pidam Gallery</title>
+  <link rel="stylesheet" href="./style.css">
+  <script src="./samples.js" defer></script>
+  <script src="./app.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="shell site-header__inner">
+      <a class="brand" href="#top"><span class="paw" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>Pidam Gallery</a>
+      <nav aria-label="ページ内メニュー">
+        <a href="#samples">制作見本</a>
+        <a href="#plans">料金</a>
+        <a class="header-cta" href="#contact">お問い合わせ</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="shell hero__inner">
+        <div class="hero__copy">
+          <h1>うちの子が、<br><span class="hero__headline"><strong>動くLINEスタンプ</strong>に。</span></h1>
+          <p>お気に入りのペット写真から、<br class="mobile-break">オリジナルの動くLINEスタンプをお作りします。</p>
+        </div>
+        <div class="hero-preview" id="hero-preview" aria-label="2Dと3Dの動くスタンプ"></div>
+        <div class="hero__actions">
+          <a class="button button--primary" href="#samples">動く見本を見る</a>
+          <a class="button button--outline" href="#plans">16個セットの料金</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="samples" class="samples shell" aria-labelledby="samples-title">
+      <div class="section-heading">
+        <h2 id="samples-title">動くスタンプの制作見本</h2>
+        <p>同じポーズを、2Dと3Dで見比べてみてください。</p>
+      </div>
+      <div id="sample-list"></div>
+      <noscript><p class="notice">動く制作見本を表示するには、ブラウザーのJavaScriptを有効にしてください。</p></noscript>
+      <p class="notice">掲載している8個のスタンプは制作見本です。実際の商品は16個セットとなります。</p>
+    </section>
+
+    <section id="plans" class="plans" aria-labelledby="plans-title">
+      <div class="shell">
+        <div class="section-heading">
+          <h2 id="plans-title">制作プラン・料金</h2>
+          <p>26種類の定番フレーズから、お好きな16個を選べます。</p>
+        </div>
+        <div class="plan-grid">
+          <article class="plan">
+            <h3>2Dイラスト風</h3>
+            <p>くっきりした輪郭と、親しみやすい表情。</p>
+            <div class="plan__price"><span>16個セット</span><strong>5,000<small>円～</small></strong></div>
+            <a class="button button--outline" href="#contact">2Dについて相談する</a>
+          </article>
+          <article class="plan plan--3d">
+            <h3>3Dキャラクター風</h3>
+            <p>ふんわりとした毛並みと、立体的な質感。</p>
+            <div class="plan__price"><span>16個セット</span><strong>7,000<small>円～</small></strong></div>
+            <a class="button button--outline" href="#contact">3Dについて相談する</a>
+          </article>
+        </div>
+        <ul class="plan-notes">
+          <li>ペットのお名前をスタンプタイトルに</li>
+          <li>オプションでお好きな言葉に変更可能</li>
+          <li>LINEスタンプの申請代行料込み</li>
+          <li>LINEスタンプの購入代金は別途必要（100コイン／250円）</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="contact" class="contact shell" aria-labelledby="contact-title">
+      <div>
+        <h2 id="contact-title">お問い合わせ・ご注文</h2>
+        <p>ご相談・ご注文は公式LINEで承ります。</p>
+        <div id="contact-link"></div>
+      </div>
+      <div class="order-flow">
+        <h3>ご相談・ご注文の流れ</h3>
+        <ol>
+          <li><span aria-hidden="true">STEP1</span>公式LINEを友だち追加</li>
+          <li><span aria-hidden="true">STEP2</span>ペットのお写真を送信</li>
+          <li><span aria-hidden="true">STEP3</span>ご希望のスタイルやフレーズをご相談</li>
+          <li><span aria-hidden="true">STEP4</span>お見積もり・ご注文確定</li>
+          <li><span aria-hidden="true">STEP5</span>お支払い</li>
+          <li><span aria-hidden="true">STEP6</span>スタンプ制作・仕上がり確認</li>
+          <li><span aria-hidden="true">STEP7</span>LINEスタンプの申請・審査・販売開始</li>
+        </ol>
+        <p>ご相談だけでもお気軽にどうぞ。</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-inner"><a class="brand" href="#top">Pidam Gallery</a><a href="#top">ページ上部へ</a></div>
+  </footer>
+
+  <dialog id="compare-dialog" aria-labelledby="compare-title">
+    <div class="dialog-header">
+      <h2 id="compare-title"></h2>
+      <form method="dialog"><button class="button button--outline dialog-close" aria-label="拡大表示を閉じる">閉じる</button></form>
+    </div>
+    <div id="compare-pair" class="compare-pair"></div>
+  </dialog>
+</body>
+</html>
