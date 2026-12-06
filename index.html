@@ -33,6 +33,7 @@
         <div class="hero__actions">
           <a class="button button--primary" href="#samples">動く見本を見る</a>
           <a class="button button--outline" href="#plans">制作料金を見る</a>
+          <a class="button button--outline" id="return-to-gallery-home" href="https://pidamgallery.github.io/pg-HP/" hidden>トップページにもどる</a>
         </div>
       </div>
     </section>
@@ -111,5 +112,15 @@
     </div>
     <div id="compare-pair" class="compare-pair"></div>
   </dialog>
+  <script>
+    if (document.referrer) {
+      const returnToGalleryHome = document.getElementById('return-to-gallery-home');
+      const previousPage = new URL(document.referrer);
+      const homePath = returnToGalleryHome.pathname;
+      const cameFromGalleryHome = previousPage.origin === returnToGalleryHome.origin &&
+        (previousPage.pathname === homePath || previousPage.pathname === homePath + 'index.html');
+      returnToGalleryHome.hidden = !cameFromGalleryHome;
+    }
+  </script>
 </body>
 </html>
