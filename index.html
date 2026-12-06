@@ -6,7 +6,7 @@
   <meta name="description" content="ペットの写真から、うちの子だけの動くLINEスタンプを制作。トイプードルの2D・3D見本と16個・24個セットの料金をご覧ください。">
   <meta name="theme-color" content="#f1f8ff">
   <title>うちの子の動くLINEスタンプ制作 | Pidam Gallery</title>
-  <link rel="stylesheet" href="./style.css">
+  <link rel="stylesheet" href="./style.css?v=header-home">
   <script src="./samples.js" defer></script>
   <script src="./app.js" defer></script>
 </head>
@@ -15,6 +15,7 @@
     <div class="shell site-header__inner">
       <a class="brand" href="#top"><span class="paw" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>Pidam Gallery</a>
       <nav aria-label="ページ内メニュー">
+        <a id="return-to-gallery-home" href="https://pidamgallery.github.io/pg-HP/" hidden>ホーム</a>
         <a href="#samples">制作見本</a>
         <a href="#plans">料金</a>
         <a class="header-cta" href="#contact">お問い合わせ</a>
@@ -33,7 +34,6 @@
         <div class="hero__actions">
           <a class="button button--primary" href="#samples">動く見本を見る</a>
           <a class="button button--outline" href="#plans">制作料金を見る</a>
-          <a class="button button--outline" id="return-to-gallery-home" href="https://pidamgallery.github.io/pg-HP/" hidden>トップページにもどる</a>
         </div>
       </div>
     </section>
@@ -119,7 +119,10 @@
       const homePath = returnToGalleryHome.pathname;
       const cameFromGalleryHome = previousPage.origin === returnToGalleryHome.origin &&
         (previousPage.pathname === homePath || previousPage.pathname === homePath + 'index.html');
-      returnToGalleryHome.hidden = !cameFromGalleryHome;
+      if (cameFromGalleryHome) {
+        returnToGalleryHome.hidden = false;
+        document.querySelector('.site-header .brand').href = returnToGalleryHome.href;
+      }
     }
   </script>
 </body>

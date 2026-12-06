@@ -126,6 +126,7 @@ dialog::backdrop { background: #122b46ad; }
   .brand { font-size: 1.12rem; gap: .3rem; }
   .paw { transform: scale(.85); }
   nav a { font-size: .82rem; }
+  nav:has(#return-to-gallery-home:not([hidden])) { flex-wrap: wrap; justify-content: flex-end; row-gap: .25rem; }
   .header-cta { padding: .43rem .55rem; }
   .mobile-break { display: inline; }
   .sticker { border-radius: .42rem; }
@@ -134,7 +135,7 @@ dialog::backdrop { background: #122b46ad; }
 }
 @media (max-width: 25rem) {
   nav { gap: .45rem; }
-  nav a:nth-child(2) { display: none; }
+  nav a[href="#plans"] { display: none; }
   .hero h1 { font-size: clamp(1.77rem, 8.6vw, 2.2rem); }
   .hero__actions .button { font-size: .86rem; padding-inline: .62rem; }
   .plan { padding: .8rem .65rem; }
@@ -142,6 +143,6 @@ dialog::backdrop { background: #122b46ad; }
   .plan .button { padding-inline: .45rem; }
 }
 @media (max-width: 22.5rem) {
-  nav a:first-child { display: none; }
+  nav a[href="#samples"] { display: none; }
 }
 @media (prefers-reduced-motion: reduce) { .sticker { transition: none; } }
