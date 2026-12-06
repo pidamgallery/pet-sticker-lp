@@ -31,13 +31,15 @@
   .portfolio-return:hover { text-decoration: underline; }
   .portfolio-return:focus-visible { outline: 2px solid #1e2926; outline-offset: 2px; }
 </style>
+<link rel="stylesheet" href="/pg-HP/line-menu-return.css">
+<script src="/pg-HP/line-menu-return.js" defer></script>
 </head>
 <body>
   <header class="site-header">
     <div class="shell site-header__inner">
       <a class="brand" href="#top"><span class="paw" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>Pidam Gallery</a>
       <nav aria-label="ページ内メニュー">
-        <a id="return-to-gallery-home" href="https://pidamgallery.github.io/pg-HP/" hidden>ホーム</a>
+        <a id="return-to-gallery-home" data-line-hide href="https://pidamgallery.github.io/pg-HP/" hidden>ホーム</a>
         <a href="#samples">制作見本</a>
         <a href="#plans">料金</a>
         <a class="header-cta" href="#contact">お問い合わせ</a>
@@ -147,7 +149,7 @@
       }
     }
   </script>
-<a class="portfolio-return" href="https://pidamgallery.github.io/pg-portfolio/#works" hidden><span aria-hidden="true">←</span> ポートフォリオの制作実績へ戻る</a>
+<a class="portfolio-return" data-line-hide href="https://pidamgallery.github.io/pg-portfolio/#works" hidden><span aria-hidden="true">←</span> ポートフォリオの制作実績へ戻る</a>
 <script>
   {
     const returnLink = document.querySelector('.portfolio-return');
@@ -160,5 +162,6 @@
     if (fromPortfolio || cameFromPortfolio) returnLink.hidden = false;
   }
 </script>
+<a class="line-menu-float" data-line-return href="https://line.me/R/oaMessage/%40460jqljz" hidden>← 公式LINEに戻る</a>
 </body>
 </html>
